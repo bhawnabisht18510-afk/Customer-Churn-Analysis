@@ -17,7 +17,6 @@ An interactive Power BI project to analyze customer churn, understand customer b
 
 - Churn Dashboard
 - Customer Risk Analysis
-- Key Insights
 
 ## Dashboard Preview
 
