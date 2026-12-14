@@ -18,6 +18,8 @@ Dashboard
 - Churn Dashboard
 - Customer Risk Analysis
 - Key Insights
+[Churn Dashboard](Churn-Dashboard.png)
+[Customer Risk Analysis](Customer-Risk-Analysis.png)
 
 Key Findings
 
@@ -26,13 +28,9 @@ Key Findings
 - Monthly contract customers show higher churn.
 - Fibre Optic users have higher churn.
 
-Recommendations
-
-- Encourage long-term contracts.
-- Improve customer support services.
-- Offer customer retention benefits.
 
 Files
 
 - Customer Churn Dataset (.xlsx)
 - Power BI Dashboard (.pbix)
+- 
