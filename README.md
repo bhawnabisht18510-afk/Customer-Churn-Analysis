@@ -1,19 +1,19 @@
-Customer Churn Analysis
+## Customer Churn Analysis
 
-Overview
+## Overview
 
 An interactive Power BI project to analyze customer churn, understand customer behavior, and identify factors affecting customer retention.
 
-Tools Used
+## Tools Used
 
 - Microsoft Excel
 - Power BI
 
-Dataset
+## Dataset
 
 7,043 customer records.
 
-##Dashboard
+## Dashboard
 
 - Churn Dashboard
 - Customer Risk Analysis
@@ -27,7 +27,7 @@ Dataset
 ### Customer Risk Analysis
 ![Customer Risk Analysis](Customer-Risk-Analysis.png)
 
-Key Findings
+## Key Findings
 
 - Overall churn rate: 26.54%
 - Churned customers: 1,869
@@ -35,7 +35,7 @@ Key Findings
 - Fibre Optic users have higher churn.
 
 
-Files
+ ## Files
 
 - Customer Churn Dataset (.xlsx)
 - Power BI Dashboard (.pbix)
