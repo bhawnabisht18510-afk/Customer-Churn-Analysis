@@ -13,13 +13,19 @@ Dataset
 
 7,043 customer records.
 
-Dashboard
+##Dashboard
 
 - Churn Dashboard
 - Customer Risk Analysis
 - Key Insights
-[Churn Dashboard](Churn-Dashboard.png)
-[Customer Risk Analysis](Customer-Risk-Analysis.png)
+
+## Dashboard Preview
+
+### Churn Dashboard
+![Churn Dashboard](Churn-Dashboard.png)
+
+### Customer Risk Analysis
+![Customer Risk Analysis](Customer-Risk-Analysis.png)
 
 Key Findings
 
